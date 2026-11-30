@@ -19,6 +19,8 @@ declare module "http" {
 const allowedOrigins = [
   "https://www.ethergalleries.com",
   "https://ethergalleries.com",
+  "https://www.ethergalleries.net",
+  "https://ethergalleries.net",
   "https://clentmode.vercel.app",
   "https://blocktoart.com",
   "https://www.blocktoart.com",
